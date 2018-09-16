@@ -15,7 +15,6 @@ Examples
 ---
 
 * Simple
-* Simple
 * Nested
 * Matching
 * Concatenation
