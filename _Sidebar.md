@@ -1,1 +1,2 @@
-Side Menu
+* [Home](Home)
+* [Syntax](Tranquil Syntax)
