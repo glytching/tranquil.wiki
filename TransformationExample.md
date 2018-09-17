@@ -1,4 +1,4 @@
-The following example shows the use of the aliases and literals to transform an input. Tranquil can create an output which contains:
+The following example shows the use of [aliases](SyntaxAlias) and [literals](SyntaxLiterals) to transform an input. Tranquil can transform an input using:
  
 * A subset of the attributes in the input
 * Additional attributes which were not present in the input. These additional attributes may have:
