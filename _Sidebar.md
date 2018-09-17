@@ -3,7 +3,7 @@ Home
 
 * [Introduction](https://github.com/glytching/tranquil/wiki#what)
 * [Implementation Details](https://github.com/glytching/tranquil/wiki#how)
-
+* [Configuration](Configuration)
 Syntax
 ---
 
