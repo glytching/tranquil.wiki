@@ -3,7 +3,7 @@
 
 Tranquil is a Java library which provides a SQL-esque language for querying JSON and `Map`s. Tranquil wraps a JSON de/serialization library and adds some predicate and projection capabilities. The inputs for these capabilities are expressed in SQL since many developers are likely to be familiar with using SQL to express `select` and `where` clauses.
 
-That's quite a mouthful so have a quick look at the simple example to clarify this
+That's quite a mouthful so have a quick look at the [simple example](SimpleExample) to clarify this
 
 ### Why?
 
