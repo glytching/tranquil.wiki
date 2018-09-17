@@ -11,8 +11,8 @@ Syntax
 
 * [Operators](SyntaxOperators)
 * [Conjunctions](SyntaxConjunctions)
-* [Literals](SyntaxLiterals)
 * [Alias](SyntaxAlias)
+* [Literals](SyntaxLiterals)
 
 Examples
 ---
