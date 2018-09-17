@@ -7,9 +7,9 @@ Home
 Syntax
 ---
 
-* Operators
-* Conjunctions
-* Literals
+* [Operators](SyntaxOperators)
+* [Conjunctions](SyntaxConjunctions)
+* [Literals](SyntaxLiterals)
 
 Examples
 ---
