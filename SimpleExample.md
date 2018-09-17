@@ -1,4 +1,9 @@
-Given this JSON string:
+The following example shows the use of:
+
+* Predicates to match a single document in a JSON array 
+* Projections to read a subset of the attributes in the matched document
+
+##### Given
 
 ```
 [
@@ -21,17 +26,18 @@ Given this JSON string:
 ]
 ```
 
-The following code ...
+##### When
 
 ```
-Tranquil.parse(json)
-  .read(
-    "name, price, quantity",
-    "quantity = 10 and name like 'ta' and owner is null "
-  )
+Tranquil.parse(json).read(
+  "name, price, quantity",
+  "quantity = 10 and name like 'ta' and owner is null "
+)
 ```
 
-... will return:
+##### Then
+
+Tranquil will return:
 
 ```
 {
@@ -40,3 +46,5 @@ Tranquil.parse(json)
   "quantity": 10
 }
 ```
+
+Follow the links in the sidebar for more complex examples exploring the full Tranquil feature set.
