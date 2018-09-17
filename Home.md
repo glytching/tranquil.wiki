@@ -1,6 +1,6 @@
 Tranquil is a Java library which provides a SQL-esque language for querying JSON and `Map`s.
 
-This documentation includes:
+This documentation will includes:
 
 * The QL syntax including usages of:
   * All operators: `=`, `!=`, `>`, `<`, `>=`, `<=`, `in`, `not in`, `like`, `not like`, `is null`, `is not null`
