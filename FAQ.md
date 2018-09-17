@@ -1,6 +1,6 @@
 ##### Can I Read JSON?
 
-See the [simple example](SimpleExample).
+Yes. See the [simple example](SimpleExample).
 
 ---
 
@@ -19,19 +19,19 @@ Yes. The `parse()` entry point accepts a `Map`. The following code will print ou
 
 ##### Can I Read XML?
 
-Not yet. Tranquil has an experimental feature which will accept XML and attempts to apply projections and predicates to it but it is not ready for use yet. If you are interested, watch (or contribute) to [this issue](https://github.com/glytching/tranquil/issues/5). 
+No (or maybe: not yet). Tranquil has an experimental feature which will accept XML and attempts to apply projections and predicates to it but it is not ready for use yet. If you are interested, watch (or contribute) to [this issue](https://github.com/glytching/tranquil/issues/5). 
 
 ---
 
 ##### Can I Read Nested Attributes?
 
-See the [nested example](NestedExample).
+Yes. See the [nested example](NestedExample).
 
 ---
 
 ##### Can I Transform My Output To A Custom Type?
 
-See the [bespoke output types example](BespokeOutputTypesExample).
+Yes. See the [bespoke output types example](BespokeOutputTypesExample).
 
 ---
 
@@ -64,7 +64,7 @@ Tranquil.using(new GsonMappingProvider(gson))
 
 ##### Can I Match The Input Without Reading It?
 
-Yes, the `exists()` entry point just applies the given predicates. No projections are involved and the return type is a boolean. 
+Yes. The `exists()` entry point just applies the given predicates. No projections are involved and the return type is a boolean. 
 
 See the [matching example](MatchingExample).
 
@@ -72,12 +72,12 @@ See the [matching example](MatchingExample).
 
 ##### Can I Select Without A Where Clause?
 
-Yes, use the `select()` entry point. For example: `Tranquil.parse(json).select("name")` will return a JSON document containing only the name attribute from the incoming JSON.
+Yes. Use the `select()` entry point. For example: `Tranquil.parse(json).select("name")` will return a JSON document containing only the name attribute from the incoming JSON.
 
 ---
 
 ##### Can I Apply a Predicate Without A Select Clause?
 
-Yes, use the `where()` entry point. For example: `Tranquil.parse(json).where("name = 'tap'")` will return the entire incoming JSON as long as it contains an attribute `name` with the value `"tap"`.
+Yes. Use the `where()` entry point. For example: `Tranquil.parse(json).where("name = 'tap'")` will return the entire incoming JSON as long as it contains an attribute `name` with the value `"tap"`.
 
 ---
