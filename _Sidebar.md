@@ -17,5 +17,4 @@ Examples
 * Simple
 * Nested
 * Matching
-* Concatenation
 * Transformation
