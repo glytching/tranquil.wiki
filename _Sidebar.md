@@ -3,6 +3,7 @@ Home
 
 * [Introduction](Home)
 * [Configuration](Configuration)
+* [Exceptions](Exceptions)
 * [FAQ](FAQ)
 
 Syntax
