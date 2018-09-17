@@ -4,6 +4,7 @@ Home
 * [Introduction](Home)
 * [Configuration](Configuration)
 * [Exceptions](Exceptions)
+* [Logging](Logging)
 * [FAQ](FAQ)
 
 Syntax
