@@ -31,7 +31,7 @@ The following example shows the use of:
 ```
 Tranquil.parse(json).read(
   "name, price, quantity",
-  "quantity = 10 and name like 'ta' and owner is null "
+  "quantity = 10 and name like 'ta' and owner is null"
 )
 ```
 
