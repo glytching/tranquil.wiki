@@ -1,7 +1,7 @@
 Home
 ---
 
-* [Introduction](https://github.com/glytching/tranquil/wiki
+* [Introduction](Home)
 * [Configuration](Configuration)
 * [FAQ](FAQ)
 
