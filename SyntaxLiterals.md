@@ -49,7 +49,10 @@ This projection:
 
 ```
 count, 
-5 + count as fivePlusCount, 40 - count as fortyMinusCount, 2 * count as doubleCount, 20 / count and twentyDividedByCount
+5 + count as fivePlusCount, 
+40 - count as fortyMinusCount, 
+2 * count as doubleCount, 
+20 / count and twentyDividedByCount
 ``` 
 
 Will return:
