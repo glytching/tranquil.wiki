@@ -1,8 +1,7 @@
 Home
 ---
 
-* [Introduction](https://github.com/glytching/tranquil/wiki#what)
-* [Implementation Details](https://github.com/glytching/tranquil/wiki#how)
+* [Introduction](https://github.com/glytching/tranquil/wiki
 * [Configuration](Configuration)
 * [FAQ](FAQ)
 
@@ -17,7 +16,7 @@ Examples
 ---
 
 * [Simple](SimpleExample)
-* Nested
-* Matching
-* Transformation
-* Bespoke Output Types
+* [Nested](NestedExample)
+* [Matching](MatchingExample)
+* [Transformation](TransformationExample)
+* [Bespoke Output Types](BespokeOutputTypesExample)
