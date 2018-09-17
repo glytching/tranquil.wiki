@@ -22,6 +22,14 @@ Tranquil is intended to meet the following needs:
 
 Tranquil uses ANTLR listeners to understand predicates and projections which are expressed using a SQL grammar. This grammar has some minor extensions to help cope with nested structures. 
 
-The input you supply is converted to a `Map` (unless, of course, it is given as a `Map`) using a standard JSON deserialization library (Gson and Jackson are supported and configurable). 
+The input you supply is converted to a `Map` (unless, of course, it is given as a `Map`) using a standard JSON de/serialization library (Gson and Jackson are supported and configurable). 
 
-The ANTLR listeners create dynamic Groovy classes which are applied to the input `Map`. 
+The ANTLR listeners create dynamic Groovy classes which are applied to the internal `Map`.
+
+The output can be further transformed, using the configured JSON de/serialization library, for example:
+
+* To a `Map`
+* To JSON
+* To a bespoke type
+* To a collection of bespoke type 
+
