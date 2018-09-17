@@ -67,3 +67,17 @@ Tranquil.using(new GsonMappingProvider(gson))
 Yes, the `exists()` entry point just applies the given predicates. No projections are involved and the return type is a boolean. 
 
 See the [matching example](MatchingExample).
+
+---
+
+##### Can I Select Without A Where Clause?
+
+Yes, use the `select()` entry point. For example: `Tranquil.parse(json).select("name")` will return a JSON document containing only the name attribute from the incoming JSON.
+
+---
+
+##### Can I Apply a Predicate Without A Select Clause?
+
+Yes, use the `where()` entry point. For example: `Tranquil.parse(json).where("name = 'tap'")` will return the entire incoming JSON as long as it contains an attribute `name` with the value `"tap"`.
+
+---
