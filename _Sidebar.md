@@ -1,8 +1,8 @@
 Home
 ---
 
-* Introduction
-* Implementation Details
+* [Introduction](https://github.com/glytching/tranquil/wiki#what)
+* [Implementation Details](https://github.com/glytching/tranquil/wiki#how)
 
 Syntax
 ---
