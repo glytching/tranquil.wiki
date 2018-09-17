@@ -1,11 +1,25 @@
-Tranquil is a Java library which provides a SQL-esque language for querying JSON and `Map`s.
 
-This documentation will includes:
+### What?
 
-* The QL syntax including usages of:
-  * All operators: `=`, `!=`, `>`, `<`, `>=`, `<=`, `in`, `not in`, `like`, `not like`, `is null`, `is not null`
-  * All conjunctions: `AND`, `OR`
-  * String literals including concatenation
-  * Numeric literals including concatenation and arithemtic operators: `+`, `-`, `*`, `/`
-* A cookbook showing example usage covering all features and various types of input 
+Tranquil is a Java library which provides a SQL-esque language for querying JSON and `Map`s. Tranquil wraps a JSON de/serialization library and adds some predicate and projection capabilities. The inputs for these capabilities are expressed in SQL since many developers are likely to be familiar with using SQL to express `select` and `where` clauses.
 
+That's quite a mouthful so have a quick look at the simple example to clarify this
+
+### Why?
+
+Tranquil is intended to meet the following needs:
+
+* Assessing whether a given `Map` structure or JSON string matches some predicates. For example:
+  * Applying an assertion in a test case
+  * Querying a stream of objects/JSON to return only those which match some predicates
+* Transforming a given `Map` structure or JSON string into another form (or format). For example, transforming: 
+  * A `Map` into JSON with different structure and/or field names and/or additional fields 
+  * JSON into JSON with different structure and/or field names and/or additional fields
+
+### How?
+
+Tranquil uses ANTLR listeners to understand predicates and projections which are expressed using a SQL grammar. This grammar has some minor extensions to help cope with nested structures. 
+
+The input you supply is converted to a `Map` (unless, of course, it is given as a `Map`) using a standard JSON deserialization library (Gson and Jackson are supported and configurable). 
+
+The ANTLR listeners create dynamic Groovy classes which are applied to the input `Map`. 
